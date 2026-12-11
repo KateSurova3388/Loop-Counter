@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"ru.sut.loopcounter"},{"l":"ru.sut.loopcounter.algorithm"},{"l":"ru.sut.loopcounter.cli"},{"l":"ru.sut.loopcounter.generator"},{"l":"ru.sut.loopcounter.model"},{"l":"ru.sut.loopcounter.service"},{"l":"ru.sut.loopcounter.ui"}];updateSearchResults();
